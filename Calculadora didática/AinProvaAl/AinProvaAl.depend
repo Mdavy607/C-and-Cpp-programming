@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1656030783 source:c:\users\notebook-davy\desktop\c (1)\calculadora didática\ainprovaal\main.cpp
+	<iostream>
+	<math.h>
+

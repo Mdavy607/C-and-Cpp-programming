@@ -1,0 +1,10 @@
+WPR.setOrigin(Vector2f(640, 400));
+            WPR.setPosition(Vector2f(640,400));
+            WPR.setScale(Vector2f(1,1));
+            WPR.setColor(Color(255,255,255,255));
+
+
+
+
+
+            window.draw(WPR);

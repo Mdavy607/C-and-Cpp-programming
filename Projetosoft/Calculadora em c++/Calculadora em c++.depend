@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1636503526 source:c:\users\notebook\desktop\c (1)\projetosoft\calculadora em c++\main.cpp
+	<iostream>
+	<math.h>
+	<stdlib.h>
+

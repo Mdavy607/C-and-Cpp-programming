@@ -1,0 +1,3 @@
+/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/rebuild_cache.dir
+/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/pong.dir
+/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/edit_cache.dir

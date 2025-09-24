@@ -1,0 +1,214 @@
+#include <stdlib.h>
+#include <stdio.h>
+#include <math.h>
+
+float unm = 0;
+
+int main()
+{
+	float op = 0;
+
+
+
+
+	printf("================================================");
+	printf("\n    =Seja bem vindo a calculadora de áreas.=\n");
+	printf("================================================\n");
+	printf("\nFIguras calculáveis : \n");
+	printf("\n Retângulo, Paralelogramo ou quadrado--[1]  \n");
+	printf(" Trapézio------------------------------[2] \n");
+	printf(" Losango-------------------------------[3] \n ");
+
+	printf("\nDigite o número da figura correspondente \n");
+	printf(">>>");
+
+	scanf("%f", &op);
+
+	printf("\n\n============================");	
+	printf("\n=Unidades de medida ======== \n============================\n");
+	
+	printf("= Metros (M) -----------[1]=  \n");
+	printf("= Centímetros (Cm) -----[2]= \n");
+	printf("= MIlímetros (Mm) ------[3]= \n");
+	printf("============================\n");
+
+	printf("\nAgora digite o número da unidade de medida  \n");
+	printf(">>>");
+
+	scanf("%f", &unm);
+
+
+
+	// [Quadrado...]
+	if (op == 1)
+	{
+		float num1, num2, result = 0;
+
+
+		printf("\n\nDIgite o valor da base \n");
+		printf(">>> ");
+		scanf("%f", &num1);
+
+		printf("\nDIgite o valor da altura \n");
+		printf(">>> ");
+		scanf("%f", &num2);
+
+		result = (num1 * num2);
+
+		if (unm == 1)
+		{
+			printf("\nÁrea total de %f", result);
+			printf(" M²\n");
+		}
+		if (unm == 2)
+		{
+			printf("\nÁrea total de %f", result);
+			printf(" Cm²\n");
+		}
+		if (unm == 3)
+		{
+			printf("\nÁrea total de %f", result);
+			printf(" Mm²\n");
+		}
+		if (op == 1)
+		{
+
+			float calcs = 0;
+
+			printf("\n\nVocê deseja visualizar os cálculos que foram feitos?\n");
+			printf("SIM [1] - NÃO [2] \n");
+			printf(">>> ");
+
+			scanf("%f", &calcs);
+
+			if (calcs == 1)
+			{
+				printf("\n\n %f x %f = %f \n", num1, num2, result);
+			}
+			if (calcs == 2)
+			{
+				printf("sem comando");
+			}
+		}
+	}
+	// [Trapézio]
+
+	if (op == 2)
+	{
+		float base1, base2, altura, result1, result2, result3 = 0;
+
+
+		printf("\nDIgite o valor da base1 \n");
+		printf(">>> ");
+		scanf("%f", &base1);
+
+		printf("\nDIgite o valor da base2 \n");
+		printf(">>> ");
+		scanf("%f", &base2);
+
+		printf("\nDIgite o valor da altura \n");
+		printf(">>> ");
+		scanf("%f", &altura);
+
+		result1 = (base1 + base2);
+		result2 = (result1 * altura);
+		result3 = (result2 / 2);
+
+		if (unm == 1)
+		{
+			printf("\nÁrea total de %f", result3);
+			printf(" M²\n");
+		}
+		if (unm == 2)
+		{
+			printf("\nÁrea total de %f", result3);
+			printf(" Cm²\n");
+		}
+		if (unm == 3)
+		{
+			printf("\nÁrea total de %f", result3);
+			printf(" Mm²\n");
+		}
+		if (op == 2)
+		{
+
+			float calcs2 = 0;
+
+			printf("\n\nVocê deseja visualizar os cálculos que foram feitos?\n");
+			printf("SIM [1] - NÃO [2] \n");
+			printf(">>> ");
+
+			scanf("%f", &calcs2);
+
+			if (calcs2 == 1)
+			{
+				printf("\n\n %f + %f = %f \n%f x %f = %f \n%f /2 = %f\n", base1, base2, result1,
+					   result1, altura, result2, result2, result3);
+			}
+			if (calcs2 == 2)
+			{
+				printf("sem comando");
+			}
+		}
+	}
+
+	// [Losango]
+
+	if (op == 3)
+	{
+		float alt1, alt2, result, result2 = 0;
+
+
+		printf("\n\nDIgite o valor da altura1 \n");
+		printf(">>> ");
+		scanf("%f", &alt1);
+
+		printf("\nDIgite o valor da altura2 \n");
+		printf(">>> ");
+		scanf("%f", &alt2);
+
+		result = (alt1 * alt2);
+		result2 = (result / 2);
+
+		if (unm == 1)
+		{
+			printf("\nÁrea total de %f", result2);
+			printf(" M²\n");
+		}
+		if (unm == 2)
+		{
+			printf("\nÁrea total de %f", result2);
+			printf(" Cm²\n");
+		}
+		if (unm == 3)
+		{
+			printf("\nÁrea total de %f", result2);
+			printf(" Mm²\n");
+		}
+		if (op == 3)
+		{
+
+			float calcs3 = 0;
+
+			printf("\n\nVocê deseja visualizar os cálculos que foram feitos?\n");
+			printf("SIM [1] - NÃO [2] \n");
+			printf(">>> ");
+
+			scanf("%f", &calcs3);
+
+			if (calcs3 == 1)
+			{
+				printf("\n\n%f x %f = %f \n%f /2 = %f\n", alt1, alt2, result, result, result2);
+			}
+			if (calcs3 == 2)
+			{
+				printf("sem comando");
+			}
+		}
+	}
+
+
+
+
+	return 0;
+}

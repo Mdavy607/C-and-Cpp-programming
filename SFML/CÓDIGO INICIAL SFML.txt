@@ -1,0 +1,40 @@
+#include<iostream>
+#include<SFML/Graphics.hpp>
+
+
+using namespace std;
+using namespace sf;
+
+int main()
+{
+    RenderWindow window(VideoMode(640, 480), "Eventos");
+
+
+    while(window.isOpen())
+    {
+        Event evento;
+
+
+        while(window.pollEvent(evento))
+        {
+            switch(evento.type){
+
+                case Event::Closed:
+                window.close();
+                return 0;
+                break;
+
+JÁ COM SWITCH
+
+	  }
+        }
+
+
+
+
+
+
+            window.clear(Color::Blue);
+            window.display();
+    }
+}

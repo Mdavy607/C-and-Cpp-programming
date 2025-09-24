@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1634758683 source:c:\users\notebook\desktop\c (1)\aula 54, try catch\main.cpp
+	<iostream>
+	<vector>
+	<stdexcept>
+

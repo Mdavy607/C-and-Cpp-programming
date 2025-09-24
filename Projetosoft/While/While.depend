@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1636410777 source:c:\users\notebook\desktop\c (1)\projetosoft\while\main.c
+	<stdlib.h>
+	<stdio.h>
+	<math.h>
+

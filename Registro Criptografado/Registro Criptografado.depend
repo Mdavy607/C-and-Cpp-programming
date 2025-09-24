@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1671900227 source:c:\users\mdavy\desktop\c (1) note\registro criptografado\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<vector>
+	<time.h>
+

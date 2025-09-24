@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1634604552 source:c:\users\notebook\desktop\c (1)\aul 51,operações com arquivos (ifstream) - parte 2\main.cpp
+	<iostream>
+	<fstream>
+

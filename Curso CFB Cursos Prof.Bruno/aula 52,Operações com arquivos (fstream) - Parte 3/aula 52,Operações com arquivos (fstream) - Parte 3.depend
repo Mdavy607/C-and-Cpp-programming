@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1634747407 source:c:\users\notebook\desktop\c (1)\aula 52,operações com arquivos (fstream) - parte 3\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+

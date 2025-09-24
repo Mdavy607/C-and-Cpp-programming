@@ -1,0 +1,71 @@
+#include<iostream>
+#include<SFML/Graphics.hpp>
+
+
+using namespace std;
+using namespace sf;
+
+int main()
+{
+
+    RenderWindow window(VideoMode(800, 600), "Eventos");
+    window.setFramerateLimit(60);
+
+
+    while(window.isOpen())
+        {
+            Event evento;
+
+
+            while(window.pollEvent(evento))
+            {
+                switch(evento.type){
+
+                    case Event::Closed:
+                    window.close();
+                    return 0;
+                    break;
+
+        //mouse pos
+                    case Event::MouseMoved:
+                        cout << "Pos X mouse : "<<  evento.mouseMove.x << endl;
+                        cout << "Pos Y mouse : "<< evento.mouseMove.y << endl;
+
+                        cout << endl;
+                        break;
+
+                }
+            }
+
+
+
+
+
+
+            window.display();
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+RectangleShape Rterm;
+
+                Rterm.setSize(Vector2f(400,400));
+                Rterm.setFillColor(Color::Black);
+                Vector2f rectanglePosition(300,300);
+
+                Rterm.setPosition(rectanglePosition);
+                Rterm.setOutlineColor(Color::White);
+                Rterm.setOutlineThickness(1);
+
+
+
+                window.draw(Rterm);

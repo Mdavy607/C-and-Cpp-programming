@@ -1,0 +1,409 @@
+The system is: Linux - 3.0.31-CM-gb632f81 - armv7l
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: /data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc -Wl,--no-undefined;-shared
+Build flags: 
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+
+The C compiler identification is GNU, found in "/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/3.17.2/CompilerIdC/a.out"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: /data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++ -Wl,--no-undefined;-shared
+Build flags: 
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+
+The CXX compiler identification is GNU, found in "/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/3.17.2/CompilerIdCXX/a.out"
+
+Determining if the C compiler works passed with the following output:
+Change Dir: /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/data/data/com.n0n3m4.droidc/files/gcc/bin/make cmTC_feeb9/fast && /data/data/com.n0n3m4.droidc/files/gcc/bin/make  -f CMakeFiles/cmTC_feeb9.dir/build.make CMakeFiles/cmTC_feeb9.dir/build
+make[1]: Entering directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_feeb9.dir/testCCompiler.c.o
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc   -Wl,--no-undefined -shared    -o CMakeFiles/cmTC_feeb9.dir/testCCompiler.c.o   -c /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp/testCCompiler.c
+Linking C executable cmTC_feeb9
+/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/bin/cmake -E cmake_link_script CMakeFiles/cmTC_feeb9.dir/link.txt --verbose=1
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc   -Wl,--no-undefined -shared      -rdynamic CMakeFiles/cmTC_feeb9.dir/testCCompiler.c.o  -o cmTC_feeb9 
+make[1]: Leaving directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+
+
+
+Detecting C compiler ABI info compiled with the following output:
+Change Dir: /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/data/data/com.n0n3m4.droidc/files/gcc/bin/make cmTC_71c3c/fast && /data/data/com.n0n3m4.droidc/files/gcc/bin/make  -f CMakeFiles/cmTC_71c3c.dir/build.make CMakeFiles/cmTC_71c3c.dir/build
+make[1]: Entering directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc   -Wl,--no-undefined -shared   -v -o CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o   -c /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCCompilerABI.c
+Using built-in specs.
+COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc
+Target: arm-linux-androideabi
+Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 10.2.0 (GCC) 
+COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/cc1 -quiet -v -iprefix /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/ /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCCompilerABI.c -mbionic -fpic -quiet -dumpbase CMakeCCompilerABI.c -mfloat-abi=softfp -mfpu=vfpv3-d16 -mtls-dialect=gnu -marm -march=armv7-a+fp -auxbase-strip CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o -version -o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccgdjbCL.s
+GNU C17 (GCC) version 10.2.0 (arm-linux-androideabi)
+	compiled by GNU C version 7.3.0, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3, isl version none
+GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include
+End of search list.
+GNU C17 (GCC) version 10.2.0 (arm-linux-androideabi)
+	compiled by GNU C version 7.3.0, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3, isl version none
+GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805
+Compiler executable checksum: 57faebd36c886cb841edfaebb218b6b4
+COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/as -v -march=armv7-a -mfloat-abi=softfp -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccgdjbCL.s
+GNU assembler version 2.29 (arm-linux-androideabi) using BFD version (GNU Binutils) 2.29
+COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/
+LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/
+COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+Linking C executable cmTC_71c3c
+/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/bin/cmake -E cmake_link_script CMakeFiles/cmTC_71c3c.dir/link.txt --verbose=1
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc   -Wl,--no-undefined -shared     -v -rdynamic CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o  -o cmTC_71c3c 
+Using built-in specs.
+COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc
+Target: arm-linux-androideabi
+Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 10.2.0 (GCC) 
+COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/
+LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/
+COLLECT_GCC_OPTIONS='-shared' '-v' '-rdynamic' '-o' 'cmTC_71c3c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/collect2 --eh-frame-hdr -shared -export-dynamic -X -m armelf_linux_eabi -Bsymbolic -z noexecstack -z relro -z now -o cmTC_71c3c /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtbegin_so.o -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0 -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib --no-undefined CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o -lgcc -lc -ldl -lgcc /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtend_so.o
+COLLECT_GCC_OPTIONS='-shared' '-v' '-rdynamic' '-o' 'cmTC_71c3c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+make[1]: Leaving directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+
+
+
+Parsed C implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include]
+  end of search list found
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include-fixed]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include-support]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include]
+  implicit include dirs: [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include;/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include-fixed;/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include-support;/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include]
+
+
+Parsed C implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/data/data/com.n0n3m4.droidc/files/gcc/bin/make cmTC_71c3c/fast && /data/data/com.n0n3m4.droidc/files/gcc/bin/make  -f CMakeFiles/cmTC_71c3c.dir/build.make CMakeFiles/cmTC_71c3c.dir/build]
+  ignore line: [make[1]: Entering directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp']
+  ignore line: [Building C object CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o]
+  ignore line: [/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc   -Wl --no-undefined -shared   -v -o CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o   -c /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCCompilerABI.c]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc]
+  ignore line: [Target: arm-linux-androideabi]
+  ignore line: [Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib]
+  ignore line: [gcc version 10.2.0 (GCC) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/cc1 -quiet -v -iprefix /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/ /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCCompilerABI.c -mbionic -fpic -quiet -dumpbase CMakeCCompilerABI.c -mfloat-abi=softfp -mfpu=vfpv3-d16 -mtls-dialect=gnu -marm -march=armv7-a+fp -auxbase-strip CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o -version -o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccgdjbCL.s]
+  ignore line: [GNU C17 (GCC) version 10.2.0 (arm-linux-androideabi)]
+  ignore line: [	compiled by GNU C version 7.3.0  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include]
+  ignore line: [End of search list.]
+  ignore line: [GNU C17 (GCC) version 10.2.0 (arm-linux-androideabi)]
+  ignore line: [	compiled by GNU C version 7.3.0  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805]
+  ignore line: [Compiler executable checksum: 57faebd36c886cb841edfaebb218b6b4]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/as -v -march=armv7-a -mfloat-abi=softfp -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccgdjbCL.s]
+  ignore line: [GNU assembler version 2.29 (arm-linux-androideabi) using BFD version (GNU Binutils) 2.29]
+  ignore line: [COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/]
+  ignore line: [LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  ignore line: [Linking C executable cmTC_71c3c]
+  ignore line: [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/bin/cmake -E cmake_link_script CMakeFiles/cmTC_71c3c.dir/link.txt --verbose=1]
+  ignore line: [/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc   -Wl --no-undefined -shared     -v -rdynamic CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o  -o cmTC_71c3c ]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-gcc]
+  ignore line: [Target: arm-linux-androideabi]
+  ignore line: [Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib]
+  ignore line: [gcc version 10.2.0 (GCC) ]
+  ignore line: [COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/]
+  ignore line: [LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-rdynamic' '-o' 'cmTC_71c3c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  link line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/collect2 --eh-frame-hdr -shared -export-dynamic -X -m armelf_linux_eabi -Bsymbolic -z noexecstack -z relro -z now -o cmTC_71c3c /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtbegin_so.o -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0 -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib --no-undefined CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o -lgcc -lc -ldl -lgcc /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtend_so.o]
+    arg [/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/collect2] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-shared] ==> ignore
+    arg [-export-dynamic] ==> ignore
+    arg [-X] ==> ignore
+    arg [-m] ==> ignore
+    arg [armelf_linux_eabi] ==> ignore
+    arg [-Bsymbolic] ==> ignore
+    arg [-znoexecstack] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-znow] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_71c3c] ==> ignore
+    arg [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtbegin_so.o] ==> ignore
+    arg [-L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0] ==> dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0]
+    arg [-L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc] ==> dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc]
+    arg [-L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib] ==> dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib]
+    arg [--no-undefined] ==> ignore
+    arg [CMakeFiles/cmTC_71c3c.dir/CMakeCCompilerABI.c.o] ==> ignore
+    arg [-lgcc] ==> lib [gcc]
+    arg [-lc] ==> lib [c]
+    arg [-ldl] ==> lib [dl]
+    arg [-lgcc] ==> lib [gcc]
+    arg [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtend_so.o] ==> ignore
+  collapse library dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0]
+  collapse library dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc]
+  collapse library dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/lib]
+  implicit libs: [gcc;c;dl;gcc]
+  implicit dirs: [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0;/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc;/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/lib]
+  implicit fwks: []
+
+
+Determining if the CXX compiler works passed with the following output:
+Change Dir: /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/data/data/com.n0n3m4.droidc/files/gcc/bin/make cmTC_69cba/fast && /data/data/com.n0n3m4.droidc/files/gcc/bin/make  -f CMakeFiles/cmTC_69cba.dir/build.make CMakeFiles/cmTC_69cba.dir/build
+make[1]: Entering directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_69cba.dir/testCXXCompiler.cxx.o
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++   -Wl,--no-undefined -shared     -o CMakeFiles/cmTC_69cba.dir/testCXXCompiler.cxx.o -c /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp/testCXXCompiler.cxx
+Linking CXX executable cmTC_69cba
+/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/bin/cmake -E cmake_link_script CMakeFiles/cmTC_69cba.dir/link.txt --verbose=1
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++   -Wl,--no-undefined -shared       -rdynamic CMakeFiles/cmTC_69cba.dir/testCXXCompiler.cxx.o  -o cmTC_69cba 
+make[1]: Leaving directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/data/data/com.n0n3m4.droidc/files/gcc/bin/make cmTC_6cd8a/fast && /data/data/com.n0n3m4.droidc/files/gcc/bin/make  -f CMakeFiles/cmTC_6cd8a.dir/build.make CMakeFiles/cmTC_6cd8a.dir/build
+make[1]: Entering directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++   -Wl,--no-undefined -shared    -v -o CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o -c /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCXXCompilerABI.cpp
+Using built-in specs.
+COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++
+Target: arm-linux-androideabi
+Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 10.2.0 (GCC) 
+COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/cc1plus -quiet -v -iprefix /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/ -D_GNU_SOURCE /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCXXCompilerABI.cpp -mbionic -fpic -quiet -dumpbase CMakeCXXCompilerABI.cpp -mfloat-abi=softfp -mfpu=vfpv3-d16 -mtls-dialect=gnu -marm -march=armv7-a+fp -auxbase-strip CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o -version -fexceptions -frtti -o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccCgGefp.s
+GNU C++14 (GCC) version 10.2.0 (arm-linux-androideabi)
+	compiled by GNU C version 7.3.0, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3, isl version none
+GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/arm-linux-androideabi"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/backward"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/arm-linux-androideabi"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/backward"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"
+ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"
+ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include
+End of search list.
+GNU C++14 (GCC) version 10.2.0 (arm-linux-androideabi)
+	compiled by GNU C version 7.3.0, GMP version 6.0.0, MPFR version 3.1.3, MPC version 1.0.3, isl version none
+GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805
+Compiler executable checksum: c7f6ef20327ce4d41d02ea2551144c75
+COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/as -v -march=armv7-a -mfloat-abi=softfp -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccCgGefp.s
+GNU assembler version 2.29 (arm-linux-androideabi) using BFD version (GNU Binutils) 2.29
+COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/
+LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/
+COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+Linking CXX executable cmTC_6cd8a
+/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6cd8a.dir/link.txt --verbose=1
+/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++   -Wl,--no-undefined -shared      -v -rdynamic CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o  -o cmTC_6cd8a 
+Using built-in specs.
+COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++
+Target: arm-linux-androideabi
+Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 10.2.0 (GCC) 
+COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/
+LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/
+COLLECT_GCC_OPTIONS='-shared' '-v' '-rdynamic' '-o' 'cmTC_6cd8a'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/collect2 --eh-frame-hdr -shared -export-dynamic -X -m armelf_linux_eabi -Bsymbolic -z noexecstack -z relro -z now -o cmTC_6cd8a /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtbegin_so.o -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0 -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib --no-undefined CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc -lc -ldl -lgcc /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtend_so.o
+COLLECT_GCC_OPTIONS='-shared' '-v' '-rdynamic' '-o' 'cmTC_6cd8a'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp'
+make[1]: Leaving directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp'
+
+
+
+Parsed CXX implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support]
+    add: [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include]
+  end of search list found
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include/c++/10.2.0]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include-fixed]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include-support]
+  collapse include dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include]
+  implicit include dirs: [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include/c++/10.2.0;/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include;/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0/include-fixed;/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include-support;/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/include]
+
+
+Parsed CXX implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/data/data/com.n0n3m4.droidc/files/gcc/bin/make cmTC_6cd8a/fast && /data/data/com.n0n3m4.droidc/files/gcc/bin/make  -f CMakeFiles/cmTC_6cd8a.dir/build.make CMakeFiles/cmTC_6cd8a.dir/build]
+  ignore line: [make[1]: Entering directory '/storage/emulated/0/C4droid_examples/SFML/multifile/pong/CMakeFiles/CMakeTmp']
+  ignore line: [Building CXX object CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++   -Wl --no-undefined -shared    -v -o CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o -c /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++]
+  ignore line: [Target: arm-linux-androideabi]
+  ignore line: [Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib]
+  ignore line: [gcc version 10.2.0 (GCC) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/cc1plus -quiet -v -iprefix /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/ -D_GNU_SOURCE /data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/share/cmake-3.17/Modules/CMakeCXXCompilerABI.cpp -mbionic -fpic -quiet -dumpbase CMakeCXXCompilerABI.cpp -mfloat-abi=softfp -mfpu=vfpv3-d16 -mtls-dialect=gnu -marm -march=armv7-a+fp -auxbase-strip CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o -version -fexceptions -frtti -o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccCgGefp.s]
+  ignore line: [GNU C++14 (GCC) version 10.2.0 (arm-linux-androideabi)]
+  ignore line: [	compiled by GNU C version 7.3.0  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/arm-linux-androideabi"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/backward"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/arm-linux-androideabi"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0/backward"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support-lp"]
+  ignore line: [ignoring nonexistent directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/sys-include"]
+  ignore line: [ignoring duplicate directory "/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/../../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include/c++/10.2.0]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/include-fixed]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include-support]
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/include]
+  ignore line: [End of search list.]
+  ignore line: [GNU C++14 (GCC) version 10.2.0 (arm-linux-androideabi)]
+  ignore line: [	compiled by GNU C version 7.3.0  GMP version 6.0.0  MPFR version 3.1.3  MPC version 1.0.3  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=91 --param ggc-min-heapsize=115805]
+  ignore line: [Compiler executable checksum: c7f6ef20327ce4d41d02ea2551144c75]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  ignore line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/as -v -march=armv7-a -mfloat-abi=softfp -mfpu=vfpv3-d16 -meabi=5 -o CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o /data/data/com.n0n3m4.droidc/files/gcc/tmpdir/ccCgGefp.s]
+  ignore line: [GNU assembler version 2.29 (arm-linux-androideabi) using BFD version (GNU Binutils) 2.29]
+  ignore line: [COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/]
+  ignore line: [LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-o' 'CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o' '-c'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  ignore line: [Linking CXX executable cmTC_6cd8a]
+  ignore line: [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6cd8a.dir/link.txt --verbose=1]
+  ignore line: [/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++   -Wl --no-undefined -shared      -v -rdynamic CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o  -o cmTC_6cd8a ]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/data/data/com.n0n3m4.droidc/files/gcc/bin/arm-linux-androideabi-g++]
+  ignore line: [Target: arm-linux-androideabi]
+  ignore line: [Configured with: ../configure --host=arm-linux-gnueabi --target=arm-linux-androideabi --enable-static --disable-shared --enable-languages=c,c++ --enable-initfini-array --disable-lto --with-float=softfp --with-fpu=vfpv3-d16 --with-arch=armv7-a --disable-libquadmath --disable-multilib --disable-libgomp --disable-libmudflap --enable-target-optspace --enable-threads --disable-libatomic --disable-tls --disable-nls --disable-sjlj-exceptions --disable-libstdc++-v3 --disable-libsanitizer --disable-plugins --disable-libgcc --disable-libssp --disable-docs --disable-libitm --with-gnu-as --with-gnu-ld --prefix=/home/n0n3m4/Desktop/C4droid/prog/c4droid/OutDir --with-mpc=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpc --with-mpfr=/home/n0n3m4/Desktop/C4droid/prog/c4droid/mpfr --with-gmp=/home/n0n3m4/Desktop/C4droid/prog/c4droid/gmp]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib]
+  ignore line: [gcc version 10.2.0 (GCC) ]
+  ignore line: [COMPILER_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/bin/]
+  ignore line: [LIBRARY_PATH=/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/:/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-shared' '-v' '-rdynamic' '-o' 'cmTC_6cd8a'  '-mfloat-abi=softfp' '-mfpu=vfpv3-d16' '-mtls-dialect=gnu' '-marm' '-march=armv7-a+fp']
+  link line: [ /data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/collect2 --eh-frame-hdr -shared -export-dynamic -X -m armelf_linux_eabi -Bsymbolic -z noexecstack -z relro -z now -o cmTC_6cd8a /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtbegin_so.o -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0 -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc -L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib --no-undefined CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc -lc -ldl -lgcc /data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtend_so.o]
+    arg [/data/data/com.n0n3m4.droidc/files/gcc/bin/../libexec/gcc/arm-linux-androideabi/10.2.0/collect2] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-shared] ==> ignore
+    arg [-export-dynamic] ==> ignore
+    arg [-X] ==> ignore
+    arg [-m] ==> ignore
+    arg [armelf_linux_eabi] ==> ignore
+    arg [-Bsymbolic] ==> ignore
+    arg [-znoexecstack] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-znow] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_6cd8a] ==> ignore
+    arg [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtbegin_so.o] ==> ignore
+    arg [-L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0] ==> dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0]
+    arg [-L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc] ==> dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc]
+    arg [-L/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib] ==> dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib]
+    arg [--no-undefined] ==> ignore
+    arg [CMakeFiles/cmTC_6cd8a.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+    arg [-lstdc++] ==> lib [stdc++]
+    arg [-lm] ==> lib [m]
+    arg [-lgcc] ==> lib [gcc]
+    arg [-lc] ==> lib [c]
+    arg [-ldl] ==> lib [dl]
+    arg [-lgcc] ==> lib [gcc]
+    arg [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib/crtend_so.o] ==> ignore
+  collapse library dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0]
+  collapse library dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc] ==> [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc]
+  collapse library dir [/data/data/com.n0n3m4.droidc/files/gcc/bin/../lib/gcc/arm-linux-androideabi/10.2.0/../../../../arm-linux-androideabi/lib] ==> [/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/lib]
+  implicit libs: [stdc++;m;gcc;c;dl;gcc]
+  implicit dirs: [/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc/arm-linux-androideabi/10.2.0;/data/data/com.n0n3m4.droidc/files/gcc/lib/gcc;/data/data/com.n0n3m4.droidc/files/gcc/arm-linux-androideabi/lib]
+  implicit fwks: []
+
+

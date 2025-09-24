@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1638385105 source:c:\users\davy merari\desktop\c (1)\sdl\newt\main.cpp
+	<SDL/SDL.h>
+	"SDL/SDL_opengl.h"
+	<stdio.h>
+	"SDL/SDL_image.h"
+	"string"
+

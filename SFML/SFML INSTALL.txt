@@ -1,0 +1,1 @@
+é só mudar o diretório em build option->Clique no nome do projeto ->search directories-> colocar napasta lib do SFML
